@@ -1,0 +1,456 @@
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="my_car_2">
+  <link name="base_footprint"/>
+
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="4.7566019435747E-19 2.7722956582335E-18 0.0494707417543642"
+        rpy="0 0 0" />
+      <mass
+        value="14.2460177631385" />
+      <inertia
+        ixx="0.119190346263007"
+        ixy="-2.84332065814771E-17"
+        ixz="-7.41153828847513E-18"
+        iyy="0.302979728170484"
+        iyz="1.86032085574317E-18"
+        izz="0.397479648354554" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="axle_1">
+    <inertial>
+      <origin
+        xyz="-2.77555756156289E-17 5.55111512312578E-17 2.62129545450147E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.45238934211693" />
+      <inertia
+        ixx="0.00493104382907453"
+        ixy="0"
+        ixz="5.26275304719552E-19"
+        iyy="0.00493104382907453"
+        iyz="-6.53646917344619E-19"
+        izz="9.0477868423386E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/axle_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/axle_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+ <joint
+    name="bask_link_axle_1"
+    type="fixed">           
+    <origin
+      xyz="0.17 -0.06 0"
+      rpy="0 0 0" />        
+       <parent link="base_link" />
+    <child link="axle_1" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link
+    name="wheel_2">
+    <inertial>
+      <origin
+        xyz="-0.025 -6.9389E-17 -8.3267E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.88357" />
+      <inertia
+        ixx="0.002485"
+        ixy="-1.1605E-19"
+        ixz="-5.888E-20"
+        iyy="0.0014266"
+        iyz="1.0842E-19"
+        izz="0.0014266" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/wheel_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/wheel_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="axle_1_wheel_2"
+    type="continuous">
+    <origin
+      xyz="0 0 0.18"
+      rpy="1.4608 1.5708 0" />
+    <parent
+      link="axle_1" />
+    <child
+      link="wheel_2" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link
+    name="wheel_4">
+    <inertial>
+      <origin
+        xyz="-0.025 -5.55111512312578E-17 4.16333634234434E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.883572933822129" />
+      <inertia
+        ixx="0.00248504887637474"
+        ixy="1.42075304004936E-19"
+        ixz="2.30807840714091E-20"
+        iyy="0.00142660213273365"
+        iyz="0"
+        izz="0.00142660213273365" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/wheel_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/wheel_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="axle_1_wheel_4"
+    type="continuous">
+    <origin
+      xyz="0 0 -0.18"
+      rpy="2.27482254035953 -1.5707963267949 0" />
+    <parent
+      link="axle_1" />
+    <child
+      link="wheel_4" />
+    <axis
+      xyz="-1 0 0" />
+  </joint>
+  <link
+    name="axle_2">
+    <inertial>
+      <origin
+        xyz="6.93889390390723E-18 2.77555756156289E-17 -1.54262107061417E-18"
+        rpy="0 0 0" />
+      <mass
+        value="0.45238934211693" />
+      <inertia
+        ixx="0.00493104382907454"
+        ixy="-1.0842021724855E-19"
+        ixz="-3.72486489210288E-20"
+        iyy="0.00493104382907453"
+        iyz="2.27009280375916E-19"
+        izz="9.0477868423386E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/axle_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/axle_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_link_axle_2"
+    type="fixed">           
+     <origin
+      xyz="-0.17 -0.06 0"
+      rpy="0 0 0" />         
+      <parent link="base_link" />
+    <child link="axle_2" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link
+    name="wheel_1">
+    <inertial>
+      <origin
+        xyz="-0.025 0 1.38777878078145E-16"
+        rpy="0 0 0" />
+      <mass
+        value="0.883572933822129" />
+      <inertia
+        ixx="0.00248504887637474"
+        ixy="-2.44806101253844E-19"
+        ixz="-8.86733746193691E-20"
+        iyy="0.00142660213273365"
+        iyz="8.13151629364128E-20"
+        izz="0.00142660213273365" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/wheel_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/wheel_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+ <joint name="axle_2_wheel_1" type="continuous">
+    <origin
+      xyz="0 0 0.18"
+      rpy="1.4608 1.5708 0" /> <parent link="axle_2" />
+    <child link="wheel_1" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <link
+    name="wheel_3">
+    <inertial>
+      <origin
+        xyz="-0.025 2.77555756156289E-17 -6.93889390390723E-18"
+        rpy="0 0 0" />
+      <mass
+        value="0.883572933822129" />
+      <inertia
+        ixx="0.00248504887637474"
+        ixy="1.29773232201298E-19"
+        ixz="-4.43999327054111E-33"
+        iyy="0.00142660213273365"
+        iyz="5.82162112116929E-36"
+        izz="0.00142660213273365" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/wheel_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/xhb1/ros2_study/src/my_car_2/meshes/wheel_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="axle_2_wheel_3" type="continuous">
+    <origin
+      xyz="0 0 -0.18"
+      rpy="2.2748 -1.5708 0" /> <parent link="axle_2" />
+    <child link="wheel_3" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <link name="lidar_link">
+    <inertial>
+      <mass value="0.1"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <cylinder radius="0.05" length="0.04"/>
+      </geometry>
+      <material name="black">
+        <color rgba="0 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.05" length="0.04"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="lidar_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="lidar_link"/>
+    <origin xyz="0 -0.12 0.02" rpy="1.575 0 0"/>
+  </joint>
+<gazebo reference="base_link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="wheel_1">
+    <material>Gazebo/Black</material>
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+  </gazebo>
+
+  <gazebo reference="wheel_2">
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <gazebo reference="wheel_3">
+    <material>Gazebo/Black</material>
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+  </gazebo>
+
+  <gazebo reference="wheel_4">
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+ <gazebo>
+    <plugin name='diff_drive' filename='libgazebo_ros_diff_drive.so'>
+      <ros>
+        <namespace>/</namespace>
+      </ros>
+
+      <left_joint>axle_1_wheel_2</left_joint>
+      <right_joint>axle_1_wheel_4</right_joint>
+
+      <wheel_separation>0.36</wheel_separation>
+      <wheel_diameter>0.2</wheel_diameter>
+
+      <max_wheel_torque>20</max_wheel_torque>
+      <max_wheel_acceleration>1.0</max_wheel_acceleration>
+
+      <command_topic>cmd_vel</command_topic>
+      <publish_odom>true</publish_odom>
+      <publish_odom_tf>true</publish_odom_tf>
+      <publish_wheel_tf>true</publish_wheel_tf>
+
+      <odometry_frame>odom</odometry_frame>
+      <robot_base_frame>base_footprint</robot_base_frame>
+    </plugin>
+  </gazebo>
+  <gazebo reference="lidar_link">
+  <material>Gazebo/Black</material>
+    <sensor name="lidar" type="ray">
+      <always_on>true</always_on>
+      <visualize>true</visualize> <update_rate>10</update_rate> <ray>
+        <scan>
+          <horizontal>
+            <samples>360</samples> <resolution>1</resolution>
+            <min_angle>0.000000</min_angle>
+            <max_angle>6.280000</max_angle> </horizontal>
+        </scan>
+        <range>
+          <min>0.120000</min> <max>8.0</max>      <resolution>0.015000</resolution>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.01</stddev>
+        </noise>
+      </ray>
+      
+      <plugin name="scan" filename="libgazebo_ros_ray_sensor.so">
+        <ros>
+          <remapping>~/out:=scan</remapping> </ros>
+        <output_type>sensor_msgs/LaserScan</output_type>
+        <frame_name>lidar_link</frame_name>
+      </plugin>
+    </sensor>
+  </gazebo>
+</robot>
